@@ -1,0 +1,153 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    background: rgb(154, 243, 228);
+}
+
+.navbar{
+    background: #111;
+    color: aliceblue;
+    padding: 20px 40px;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+
+.hero{
+    text-align: center;
+    padding: 80px 30px;
+    background: #fff;
+}
+
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    color: #555;
+    margin-bottom: 20PX;
+}
+
+.hero button{
+    padding: 12px 25px;
+    background: #ffee07;
+    color: rgb(63, 50, 50);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card{
+    background: whitesmoke;
+    padding: 30px;
+    width: 150px;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.5);
+} */
+
+/* Ronaldo page start */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    background: rgb(233, 235, 120);
+    color: #222;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    padding-left: 15px;
+    background: white;
+}
+
+.content h1{
+    font-size: 100px;
+    color: #161515;
+    margin-bottom: 3px;
+
+}
+
+.content p{
+    font-size: 50px;
+    color: #161515;
+    margin-bottom: 3px;
+}
+
+.content button{
+    padding: 12px 30px;
+    border: none;
+    background: #111;
+    border-radius: 6px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.image img{
+    width: 500px;
+    border-radius: 20px;
+}
+
+.about{
+    padding: 50px 80px;
+    background: #dfdff3;
+}
+
+.about h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.about p{
+    max-width: 600px;
+    color: #555;
+}
+
+.stats{
+    display: flex;
+    gap: 20px;
+    padding: 40px 80px;
+    background: rgb(216, 216, 216);
+}
+
+.card{
+    background: rgb(240, 239, 239);
+    padding: 15px;
+    width: 150px;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 10px 15px rgba(109, 109, 109, 0.5);  
+}
+
+.card h3{
+    font-size: 30px;
+    color: #000;
+}
+
+.card p{
+    font-size: 20px;
+    color: #666;
+}
